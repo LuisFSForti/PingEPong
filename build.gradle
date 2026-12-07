@@ -18,7 +18,7 @@ allprojects {
 
     version = '1.0'
     ext {
-        appName = "ProjetoPratica"
+        appName = "Ping e Pong"
         gdxVersion = '1.10.0'
         roboVMVersion = '2.3.12'
         box2DLightsVersion = '1.5'
@@ -59,7 +59,7 @@ project(":android") {
 
     android {
         compileSdkVersion 31
-        buildToolsVersion '31.0.3'
+        buildToolsVersion '30.0.3'
         defaultConfig {
             applicationId "com.example.abc.test"
             minSdkVersion 31
